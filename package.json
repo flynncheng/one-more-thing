@@ -1,0 +1,23 @@
+{
+  "name": "one-more-thing",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "shopify": "shopify",
+    "build": "shopify app build",
+    "dev": "shopify app dev",
+    "deploy": "shopify app deploy",
+    "generate": "shopify app generate",
+    "info": "shopify app info"
+  },
+  "workspaces": [
+    "extensions/*"
+  ],
+  "dependencies": {
+    "@preact/signals": "^2.6.2",
+    "@shopify/app": "^3.58.2",
+    "@shopify/cli": "^3.90.0"
+  },
+  "author": "",
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,28 @@
+api_version = "2026-01"
+
+[[extensions]]
+uid = "e5ae5239-0e13-51ac-38c2-c5c80c7c5a35a552331a"
+type = "ui_extension"
+name = "One More Thing"
+handle = "one-more-thing"
+
+[extensions.capabilities]
+block_progress = true
+shop_pay_block_progress = true
+
+[[extensions.targeting]]
+target = "purchase.checkout.actions.render-before"
+module = "./src/Checkout.tsx"
+
+[extensions.settings]
+[[extensions.settings.fields]]
+key = "checkbox_label"
+type = "multi_line_text_field"
+name = "Consent message (required)"
+description = "The checkbox label text shown to customers."
+
+[[extensions.settings.fields]]
+key = "error_message"
+type = "single_line_text_field"
+name = "Error message (optional)"
+description = "The error message shown when checkbox is not checked."
