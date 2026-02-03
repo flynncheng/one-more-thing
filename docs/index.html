@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One More Thing - Shopify Checkout Consent App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            background: white;
+            border-radius: 16px;
+            padding: 48px;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        .logo {
+            font-size: 48px;
+            margin-bottom: 16px;
+        }
+        h1 {
+            color: #1a1a2e;
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+        .tagline {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+        .features {
+            text-align: left;
+            margin-bottom: 32px;
+        }
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 16px;
+        }
+        .feature-icon {
+            color: #667eea;
+            margin-right: 12px;
+            font-size: 20px;
+        }
+        .feature-text {
+            color: #444;
+            line-height: 1.5;
+        }
+        .cta {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+        .footer {
+            margin-top: 32px;
+            color: #999;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">&#10003;</div>
+        <h1>One More Thing</h1>
+        <p class="tagline">Add a customizable consent checkbox to your Shopify checkout. Ensure customers agree to your terms before completing their purchase.</p>
+
+        <div class="features">
+            <div class="feature">
+                <span class="feature-icon">&#10003;</span>
+                <span class="feature-text"><strong>Block Checkout</strong> - Prevent orders until customers check the consent box</span>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">&#10003;</span>
+                <span class="feature-text"><strong>Customizable Text</strong> - Set your own checkbox label and error message</span>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">&#10003;</span>
+                <span class="feature-text"><strong>Works with Shop Pay</strong> - Consent requirement applies to all checkout methods</span>
+            </div>
+        </div>
+
+        <a href="https://apps.shopify.com" class="cta">View on Shopify App Store</a>
+
+        <p class="footer">A Shopify Checkout UI Extension</p>
+    </div>
+</body>
+</html>
